@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/style/style.css">
+    <title>todo-Ls-crud</title>
+</head>
+<body>
+    <div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+            <h2 id="addTaskTitle">Add Task Title</h2>
+            <form id="todoForm">
+                <div class="form-group">
+                    <label for="todoItemControl" class="st-only">todoItem</label>
+                    <input type="text" id="todoItemControl" placeholder="Todo Item" class="form-control">
+                </div>
+               
+                <button id="addTodoBtn" class="btn btn-primary btn-sm btn-block" type="submit">Add Todo </button>
+                <button id="updateTodoBtn" class="btn btn-info btn-sm btn-block d-none" type="button">Update Todo </button>
+
+            </form>
+        </div>
+
+</div>
+        <div class="col-md-6">
+            <ul class="list-group mt-4" id="todosContainer">
+                <!-- <li class="list-group-item d-flex justify-content-between">
+                    <strong>Testing</strong>
+                    <div>
+                     <button class="btn btn-sm btn-outline-info">edit</button>
+                     <button class="btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li> -->
+            </ul>
+        </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
