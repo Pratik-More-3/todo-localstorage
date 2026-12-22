@@ -1,0 +1,111 @@
+body {
+    min-height: 100vh;
+    background: #f3f6fb;
+    color: #25324b;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+    max-width: 960px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.container > .row {
+    align-items: flex-start;
+}
+
+#todoForm,
+#todosContainer {
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid #e5eaf2;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(37, 50, 75, 0.06);
+}
+
+#addTaskTitle {
+    margin: 0 0 1.25rem;
+    color: #25324b;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+#todoItemControl {
+    min-height: 44px;
+    border-color: #d7dfeb;
+    border-radius: 7px;
+}
+
+#todoItemControl:focus {
+    border-color: #648cf5;
+    box-shadow: 0 0 0 3px rgba(100, 140, 245, 0.18);
+}
+
+#todoForm .btn {
+    min-height: 40px;
+    margin-top: 0.5rem;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+#todosContainer {
+    margin-top: 0 !important;
+    padding: 0;
+    overflow: hidden;
+    list-style: none;
+}
+
+#todosContainer:empty {
+    display: none;
+}
+
+#todosContainer .list-group-item {
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border: 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+#todosContainer .list-group-item:last-child {
+    border-bottom: 0;
+}
+
+#todosContainer strong {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: 600;
+}
+
+#todosContainer .list-group-item > div {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.5rem;
+}
+
+#todosContainer .btn {
+    border-radius: 6px;
+}
+
+@media (max-width: 767.98px) {
+    .container {
+        padding-top: 1rem;
+    }
+
+    #todosContainer {
+        margin-top: 1rem !important;
+    }
+}
+
+@media (max-width: 420px) {
+    #todoForm,
+    #todosContainer {
+        padding: 1rem;
+    }
+
+    #todosContainer .list-group-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
